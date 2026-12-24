@@ -116,8 +116,8 @@ The images are not included in this repository.
 
 ## Report and video
 
-- Report: [report.pdf](report.pdf)
-- Video: [ADD_YOUTUBE_LINK](https://youtu.be/CzOL6M0P0gI)
+- Report: [EuroSAT_VisualAnalysis](report.pdf)
+- Video: [Project Presentation Video](https://youtu.be/CzOL6M0P0gI)
 
 ## AI use disclosure
 
