@@ -1,0 +1,11 @@
+,Colour histogram,CLIP
+AnnualCrop,0.576,0.889
+Forest,0.778,0.981
+HerbaceousVegetation,0.606,0.898
+Highway,0.3,0.693
+Industrial,0.793,0.939
+Pasture,0.59,0.809
+PermanentCrop,0.567,0.772
+Residential,0.711,0.94
+River,0.517,0.712
+SeaLake,0.794,0.929

@@ -1,0 +1,7 @@
+data/
+cache/
+clip_chunks/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.zip

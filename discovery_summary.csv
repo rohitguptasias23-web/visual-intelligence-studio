@@ -1,0 +1,11 @@
+,Colour purity,CLIP purity,Neighbour overlap
+AnnualCrop,0.596,0.889,0.015
+Forest,0.786,0.978,0.014
+HerbaceousVegetation,0.59,0.883,0.033
+Highway,0.318,0.708,0.011
+Industrial,0.787,0.932,0.02
+Pasture,0.6,0.82,0.01
+PermanentCrop,0.583,0.797,0.025
+Residential,0.745,0.946,0.031
+River,0.515,0.74,0.029
+SeaLake,0.793,0.93,0.041
