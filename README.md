@@ -25,9 +25,6 @@ A visual explorer for the EuroSAT RGB satellite images (27,000 tiles, 10 land-us
 
 [![Streamlit similar images](Screenshot/streamlit_similar.jpeg)](Screenshot/streamlit_similar.jpeg)
 
-### Streamlit clustered layout
-
-[![Streamlit clustered layout](Screenshot/streamlit_clustered.jpeg)](Screenshot/streamlit_clustered.jpeg)
 
 ## Features
 
